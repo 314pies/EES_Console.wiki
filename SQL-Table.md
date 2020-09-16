@@ -1,7 +1,7 @@
 ```
 CREATE TABLE account(  
     accountId int NOT NULL AUTO_INCREMENT,  
-    /*MD5*/passwordHash char(32)NOT NULL,  
+    passwordHash char(32)NOT NULL,  
     displayName varchar(30) NOT NULL,  
     email varchar(30) NOT NULL,  
     birthday Date,  
